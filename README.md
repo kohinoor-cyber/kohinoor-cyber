@@ -40,10 +40,3 @@ I am starting my hands-on practice on **Hack The Box** and using this GitHub pro
 * Understanding core networking concepts (IP, DNS, ports, HTTP/HTTPS)
 * Solving beginner labs on Hack The Box and documenting my notes cleanly
 * Building small web and scripting projects to strengthen my basics
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kohinoor-cyber&show_icons=true&bg_color=0D1117&title_color=9FEF00&icon_color=9FEF00&text_color=C9D1D9&border_color=30363D" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kohinoor-cyber&layout=compact&bg_color=0D1117&title_color=9FEF00&text_color=C9D1D9&border_color=30363D" width="49%" alt="Top Languages" />
-</div>
