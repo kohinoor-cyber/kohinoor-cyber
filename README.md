@@ -1,25 +1,25 @@
-<h1 align="center"> Hi, I'm KOHINOOR</h1>
-
-<h3 align="center">
-  <code>Aspiring Penetration Tester & Cybersecurity Learner</code>
-</h3>
+<h1 align="center">Hi, I'm Kohinoor</h1>
+<p align="center">
+  <b>Offensive Security & Penetration Testing · Linux · Python · Bash</b>
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CYBERSECURITY-LEARNER-0078D4?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity Learner" />
-  <img src="https://img.shields.io/badge/LINUX-ENTHUSIAST-F1C40F?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Enthusiast" />
-  <img src="https://img.shields.io/badge/HACK%20THE%20BOX-PRACTICING-E67E22?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box" />
-  <img src="https://img.shields.io/badge/GIT-GITHUB-E74C3C?style=for-the-badge&logo=git&logoColor=white" alt="Git & GitHub" />
+  <a href="https://app.hackthebox.com"><img src="https://img.shields.io/badge/Hack%20The%20Box-kohinoor--cyber-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=000000" alt="Hack The Box" /></a>
+  <img src="https://img.shields.io/badge/Linux-Kali%20%7C%20Ubuntu-557C94?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/Scripting-Python%20%7C%20Bash-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Scripting" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%26%20PrivEsc-E74C3C?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Focus" />
 </p>
 
 ---
-## 💫 About Me
+
+## About Me
 
 <table>
   <tr>
     <td width="58%" valign="top">
 
 ```yaml
-Name: Kohinoor 
+Name: Kohinoor Nardia
 Handle: kohinoor-cyber
 Focus: Offensive Security & Penetration Testing
 Education: B.Sc. Computer Science
