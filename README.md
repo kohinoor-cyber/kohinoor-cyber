@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kohinoor Nardia
+# Kohinoor 
 
 **B.Sc. Computer Science · Linux · Networking · Cybersecurity Learner**
 
@@ -16,7 +16,7 @@
 
 ### About Me
 
-Hi, I'm **Kohinoor** (`kohinoor-cyber`), a B.Sc. Computer Science student currently building my foundation in Linux, computer networking, and cybersecurity.
+Hi, I'm **Kohinoor** , a B.Sc. Computer Science student currently building my foundation in Linux, computer networking, and cybersecurity.
 
 I am starting my hands-on practice on **Hack The Box** and using this GitHub profile to keep track of my learning notes, basic scripts, and small projects as I progress.
 
