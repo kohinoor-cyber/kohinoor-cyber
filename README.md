@@ -12,34 +12,30 @@
 </p>
 
 ---
-
 ## 💫 About Me
 
 <table>
   <tr>
-    <td width="55%" valign="top">
+    <td width="58%" valign="top">
 
-```text
-Name: Kohinoor
-Role:
-  Aspiring Penetration Tester & Security Learner
+```yaml
+Name: Kohinoor 
+Handle: kohinoor-cyber
+Focus: Offensive Security & Penetration Testing
+Education: B.Sc. Computer Science
+Location: Punjab, India
 
-Education:
-  B.Sc. Computer Science
+Core Areas:
+  - Web & Network Reconnaissance
+  - Linux Administration & Privilege Escalation
+  - Vulnerability Analysis & Exploitation
+  - Python & Bash Security Automation
 
-Location:
-  India
+Platforms:
+  - Hack The Box
+  - Kali Linux / Ubuntu
 
-Currently Learning:
-  - Linux & Terminal
-  - Computer Networking
-  - Web Security Basics
-  - Python & Bash Scripting
-  - Hack The Box Labs
-
-Current Goal:
-  Build strong basics in networking & Linux
-  and practice on real lab machines.
-
-Motto:
-  Learn -> Break -> Fix -> Repeat 🚀
+Objective:
+  Develop deep offensive security fundamentals,
+  build reliable CLI tooling, and document
+  reproducible lab methodologies.
