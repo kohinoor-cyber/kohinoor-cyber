@@ -1,33 +1,45 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=9FEF00&center=true&vCenter=true&width=650&lines=root%40kohinoor-cyber%3A~%23+.%2Finit_profile.sh;Offensive+Security+%7C+Penetration+Testing;Hack+The+Box+%7C+Linux+%7C+Python+%7C+Bash" alt="Typing SVG" />
-</p>
+<h1 align="center"> Hi, I'm KOHINOOR</h1>
+
+<h3 align="center">
+  <code>Aspiring Penetration Tester & Cybersecurity Learner</code>
+</h3>
 
 <p align="center">
-  <a href="https://app.hackthebox.com"><img src="https://img.shields.io/badge/HTB-kohinoor--cyber-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="HTB" /></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-111927?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Focus-Web_%26_PrivEsc-111927?style=for-the-badge&logo=kalilinux&logoColor=F43F5E" alt="Focus" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-LEARNER-0078D4?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cybersecurity Learner" />
+  <img src="https://img.shields.io/badge/LINUX-ENTHUSIAST-F1C40F?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Enthusiast" />
+  <img src="https://img.shields.io/badge/HACK%20THE%20BOX-PRACTICING-E67E22?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box" />
+  <img src="https://img.shields.io/badge/GIT-GITHUB-E74C3C?style=for-the-badge&logo=git&logoColor=white" alt="Git & GitHub" />
 </p>
 
-<br/>
+---
+
+## 💫 About Me
 
 <table>
   <tr>
-    <td width="52%" valign="top">
+    <td width="55%" valign="top">
 
-### `$ whoami`
+```text
+Name: Kohinoor
+Role:
+  Aspiring Penetration Tester & Security Learner
 
-```bash
-┌──(kohinoor㉿kali)-[~]
-└─$ cat profile.json
-{
-  "name": "Kohinoor Nardia",
-  "handle": "kohinoor-cyber",
-  "role": "Offensive Security Practitioner",
-  "os": ["Kali Linux", "Ubuntu", "Windows"],
-  "languages": ["Python", "Bash", "SQL"],
-  "interests": [
-    "Web & API Exploitation",
-    "Linux Privilege Escalation",
-    "Recon Automation"
-  ]
-}
+Education:
+  B.Sc. Computer Science
+
+Location:
+  India
+
+Currently Learning:
+  - Linux & Terminal
+  - Computer Networking
+  - Web Security Basics
+  - Python & Bash Scripting
+  - Hack The Box Labs
+
+Current Goal:
+  Build strong basics in networking & Linux
+  and practice on real lab machines.
+
+Motto:
+  Learn -> Break -> Fix -> Repeat 🚀
